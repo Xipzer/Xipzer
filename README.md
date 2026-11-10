@@ -57,6 +57,18 @@ Wrote the contract stack across seven launcher generations (hooks, routed price 
 
 ---
 
+## Open Source
+
+- [SteamBridge](https://github.com/Xipzer/mac-windows-gaming): play Windows games from the native macOS Steam client on Apple Silicon, through Wine 11 with D3DMetal or DXMT. One-command installer.
+- [nxnative](https://github.com/seedds/nxnative): 35 pull requests to a 14k-star project that runs Switch games natively on iPhone, iPad and Mac. Metal render passes, barriers, MetalFX and FSR upscaling, iPad keyboard and mouse.
+- [Carry](https://github.com/Xipzer/carry): self-hostable Circle CCTP frontend for moving native USDC across 25 networks with no app fees.
+- [Kybera](https://github.com/Xipzer/Kybera_App): in-browser multi-chain wallet with an AI research agent for new token launches.
+- [Blackout](https://github.com/Xipzer/blackout-tray): tiny Windows tray app. One click turns the screens off, and RGB, fans, monitor power and window layout follow.
+- [DefiLlama dimension-adapters](https://github.com/DefiLlama/dimension-adapters): merged adapters.
+- Kimaki and OpenCode tooling: [whisper shim](https://github.com/Xipzer/kimaki-whisper-shim), [provider kit](https://github.com/Xipzer/kimaki-provider-kit), [Anthropic accounts](https://github.com/Xipzer/kimaki-anthropic-accounts), [session repair](https://github.com/Xipzer/opencode-session-repair).
+
+---
+
 ## Experience
 
 ### Smart Contracts
